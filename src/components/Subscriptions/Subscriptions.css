@@ -1,0 +1,10 @@
+.listOfSubscriptions {
+    display: flex;
+    width: 85%;
+    margin: 0 auto;
+    overflow-x: auto; 
+}
+
+.itemOfListSubscriptions {
+    width: 400px;
+}
