@@ -9,7 +9,7 @@ import { BrowserRouter, Route, Routes } from 'react-router';
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <Provider store={store}>
-      <BrowserRouter>
+      <BrowserRouter basename="/redThat_dev">
         <App />
       </BrowserRouter>
     </Provider>
